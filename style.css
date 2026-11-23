@@ -691,6 +691,10 @@ section h2::after {
     letter-spacing: 0.3px;
 }
 
+.cert-meta-progress {
+    color: #e65100;
+}
+
 .cert-content h3 {
     color: #1a237e;
     font-size: 1.15rem;
