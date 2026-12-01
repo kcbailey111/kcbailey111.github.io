@@ -11,7 +11,7 @@
     <title>Kyler Bailey - Cybersecurity & IT</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <script src="script.js" defer></script>
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=5">
    
 </head>
 <body>
@@ -25,6 +25,7 @@
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <!-- <li><a href="#experience">Experience</a></li> -->
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#classes">Classes</a></li>
                 <li><a href="#certifications">Certifications</a></li>
@@ -42,9 +43,9 @@
             <p>Computer Science graduate focused on securing systems, supporting infrastructure, and automating IT operations</p>
             <div class="cta-buttons">
                 <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="resume/2026_KylerBaileyResume.pdf" 
+                <a href="resume/Kyler-Bailey-Resume-2026.pdf" 
                    class="btn btn-resume" 
-                   download="KylerBailey_Resume_2026.pdf"
+                   download="Kyler-Bailey-Resume-2026.pdf"
                    rel="noopener noreferrer"
                    type="application/pdf">
                     <i class="fas fa-download"></i> Download Resume
@@ -75,51 +76,83 @@
         </div>
     </section>
 
+    <!-- Experience Section
+         Uncomment this block, and the Experience nav link above, to show it on the page.
+    <section id="experience" class="section-dark">
+        <div class="container">
+            <h2>Experience</h2>
+            <p class="section-intro">Hands-on IT work that supports my path into cybersecurity and systems support.</p>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="experience-content">
+                        <span class="experience-meta">Internship</span>
+                        <h3>IT Intern</h3>
+                        <p class="experience-org">Milliken &amp; Company</p>
+                        <p>Built a PowerShell tool that automated asset management tasks, reducing manual work and improving the accuracy of IT inventory records.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+
     <!-- Skills Section -->
     <section id="skills" class="section-dark">
         <div class="container">
             <h2>Technical Skills</h2>
             <div class="skills-grid">
-                
-                <div class="skill-category">
-                    <div class="skill-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3>Cybersecurity</h3>
-                    <ul class="skill-list">
-                        <li>Security principles and risk management</li>
-                        <li>Network defense</li>
-                        <li>Threat response</li>
-                        <li>Identity and access management</li>
-                        <li>CompTIA Security+ preparation</li>
-                    </ul>
-                </div>
-
-                <div class="skill-category">
-                    <div class="skill-icon">
-                        <i class="fas fa-network-wired"></i>
-                    </div>
-                    <h3>Networking &amp; IT</h3>
-                    <ul class="skill-list">
-                        <li>TCP/IP, DNS, and DHCP</li>
-                        <li>Routing and switching</li>
-                        <li>Network architecture</li>
-                        <li>PowerShell automation</li>
-                        <li>IT asset management</li>
-                    </ul>
-                </div>
-
                 <div class="skill-category">
                     <div class="skill-icon">
                         <i class="fas fa-code"></i>
                     </div>
-                    <h3>Programming</h3>
+                    <h3>Languages</h3>
                     <ul class="skill-list">
                         <li>Python</li>
-                        <li>SQL</li>
-                        <li>PowerShell</li>
                         <li>Java</li>
                         <li>JavaScript</li>
+                        <li>SQL</li>
+                        <li>PowerShell</li>
+                        <li>HTML</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Software &amp; Data</h3>
+                    <ul class="skill-list">
+                        <li>Data Structures &amp; Algorithms</li>
+                        <li>ETL / Data Pipelines</li>
+                        <li>Process Automation</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>IT &amp; Security</h3>
+                    <ul class="skill-list">
+                        <li>Cybersecurity</li>
+                        <li>Virtualization (Proxmox VE)</li>
+                        <li>Networking (TCP/IP, VLANs, Static IP Addressing)</li>
+                        <li>Linux (Ubuntu)</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI</h3>
+                    <ul class="skill-list">
+                        <li>AI Agent Development</li>
+                        <li>Claude API Integration</li>
+                        <li>Prompt Engineering</li>
                     </ul>
                 </div>
             </div>
@@ -311,6 +344,24 @@
         <div class="container">
             <h2>Featured Projects</h2>
             <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Virtualized Networking &amp; Security Homelab</h3>
+                        <p>Deployed Proxmox VE on bare-metal mini PC hardware and provisioned an Ubuntu Linux VM with virtualized storage and baseline snapshots for rapid rollback during testing. Built an isolated management network (managed switch, hypervisor, admin laptop) with static IPv4 addressing and RFC 8375-compliant naming. Configured a VLAN-aware Proxmox bridge (802.1Q) to support single-cable trunking and staged an OPNsense firewall for planned multi-VLAN segmentation.</p>
+                        <div class="project-tags">
+                            <span class="tag">Proxmox VE</span>
+                            <span class="tag">Ubuntu Linux</span>
+                            <span class="tag">OPNsense</span>
+                            <span class="tag">802.1Q VLANs</span>
+                            <span class="tag">Managed Switch</span>
+                            <span class="tag">TCP/IP</span>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="project-card">
                     <div class="project-image">
                         <i class="fas fa-robot"></i>
