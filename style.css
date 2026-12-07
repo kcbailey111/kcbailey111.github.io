@@ -715,6 +715,28 @@ section h2::after {
     gap: 6px;
 }
 
+.cert-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.cert-actions .btn {
+    margin: 0;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #1a237e;
+    border: 2px solid #1a237e;
+}
+
+.btn-outline:hover {
+    background: #1a237e;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
 .claude-cert-dropdown {
     grid-column: 1 / -1;
     background: #fff;
